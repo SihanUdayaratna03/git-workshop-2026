@@ -10,7 +10,7 @@
  * @param {string} username - Raw username input from the user
  * @returns {string} Normalized username
  */
-function normalizeUsername(userfirstname){
+function normalizeUsername(userlastname){
 function normalizeUsername(username)  {
 return username.trim().toLowerCase();
    }
